@@ -1,0 +1,9 @@
+{
+    "appId": "com.aliisystem.desktop",
+    "productName": "ALII System",
+    "directories": { "output": "dist" },
+    "files": ["**/*"],
+    "mac": { "target": ["dmg"] },
+    "win": { "target": ["nsis"] },
+    "linux": { "target": ["AppImage"] }
+}
